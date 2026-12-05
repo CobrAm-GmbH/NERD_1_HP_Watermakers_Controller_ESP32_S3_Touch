@@ -1,0 +1,30 @@
+# Build artifacts
+build/
+*.bin
+*.elf
+*.map
+*.hex
+*.o
+*.a
+
+# Backup files
+*.bak
+*.bak.*
+*~
+*.tmp
+
+# Local IDE configuration
+.theia/
+.vscode/
+.idea/
+
+# Local credentials
+.env
+secrets.h
+arduino_secrets.h
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
